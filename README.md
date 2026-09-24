@@ -47,6 +47,14 @@ Whether it's a pixel-art level, a dashboard, or a full web platform, I care abou
 
 ## 🚀 What I'm building
 
+### 🗓️ RoutineOS — Personal Routine, Scheduling & Performance Platform
+
+**A personal operating system for routines: plan → schedule → execute → score → analyze → improve** *(private repository)* — Next.js 14 + TypeScript + Supabase (Auth + Postgres + RLS), built as a modular monolith with docs-first engineering (architecture, database, security, deployment).
+
+Covers the full personal-productivity loop: email/password auth with onboarding, categories and habits (difficulty 1–5, priority 1–4, points, durations), deterministic 30-day idempotent task generation across `ONE_TIME/DAILY/WEEKLY/EVERY_N_DAYS` schedules, atomic idempotent completion (`complete_task` RPC) with timing scoring and difficulty multipliers, workload intelligence with overload warnings, deterministic recommendations, dashboard + day/week calendar with task reschedule and cancel actions, daily/weekly/monthly analytics (trends, points, hourly activity, workload), settings with JSON export, dark/light/system themes, and en/fa i18n architecture — all on row-level-secured Postgres with Zod validation, no secrets committed, and **27/27 Vitest green**.
+
+**Stack:** TypeScript · Next.js 14 · React · Tailwind CSS · Supabase (Auth/Postgres/RLS) · Zod · React Hook Form · Recharts · date-fns · next-themes · Vitest
+
 ### 🎮 [Indie Game Platform](https://github.com/AliMoradpourArani/indie-game-platform)
 
 **A modern, local-first marketplace platform for independent game developers** — connecting players, developers, and administrators.
@@ -97,6 +105,8 @@ An early Android app written in Java — Retrofit networking, RecyclerView lists
 ![React](https://img.shields.io/badge/React-20232A?style=flat-square&logo=react&logoColor=61DAFB)
 ![Vite](https://img.shields.io/badge/Vite-646CFF?style=flat-square&logo=vite&logoColor=white)
 ![Node.js](https://img.shields.io/badge/Node.js-339933?style=flat-square&logo=nodedotjs&logoColor=white)
+![Next.js](https://img.shields.io/badge/Next.js-000000?style=flat-square&logo=nextdotjs&logoColor=white)
+![Supabase](https://img.shields.io/badge/Supabase-3ECF8E?style=flat-square&logo=supabase&logoColor=white)
 ![Express](https://img.shields.io/badge/Express-000000?style=flat-square&logo=express&logoColor=white)
 ![Prisma](https://img.shields.io/badge/Prisma-2D3748?style=flat-square&logo=prisma&logoColor=white)
 ![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=flat-square&logo=postgresql&logoColor=white)
@@ -113,8 +123,8 @@ An early Android app written in Java — Retrofit networking, RecyclerView lists
 </div>
 
 **AI & Data:** Python · AI engineering · LLM integrations  \
-**Backend:** Python · FastAPI · Express · Prisma · REST APIs · PostgreSQL · SQLite  \
-**Frontend:** React · TypeScript · JavaScript · Vite · Tailwind CSS · CSS Modules  \
+**Backend:** Python · FastAPI · Express · Next.js route handlers · Prisma · REST APIs · PostgreSQL · Supabase Auth/RLS · SQLite  \
+**Frontend:** React · Next.js · TypeScript · JavaScript · Vite · Tailwind CSS · CSS Modules  \
 **Games:** Godot · GDScript · Pixel art · Game design  \
 **Mobile / Infra:** Android (Java) · Docker · GitHub Actions · Git · Linux
 
