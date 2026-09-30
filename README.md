@@ -47,11 +47,13 @@ Whether it's a pixel-art level, a dashboard, or a full web platform, I care abou
 
 ## 🚀 What I'm building
 
-### 🗓️ RoutineOS — Personal Routine, Scheduling & Performance Platform
+### 🗓️ [RoutineOS — Personal Routine, Scheduling & Performance Platform](https://github.com/AliMoradpourArani/routine-os)
 
-**A personal operating system for routines: plan → schedule → execute → score → analyze → improve** *(private repository)* — Next.js 14 + TypeScript + Supabase (Auth + Postgres + RLS), built as a modular monolith with docs-first engineering (architecture, database, security, deployment).
+**A personal operating system for routines: plan → schedule → execute → score → analyze → improve** — and when reality changes, it helps you *recover* instead of forcing you to repair the whole schedule by hand.
 
-Covers the full personal-productivity loop: email/password auth with onboarding, categories and habits (difficulty 1–5, priority 1–4, points, durations), deterministic 30-day idempotent task generation across `ONE_TIME/DAILY/WEEKLY/EVERY_N_DAYS` schedules, atomic idempotent completion (`complete_task` RPC) with timing scoring and difficulty multipliers, workload intelligence with overload warnings, deterministic recommendations, dashboard + day/week calendar with task reschedule and cancel actions, daily/weekly/monthly analytics (trends, points, hourly activity, workload), settings with JSON export, dark/light/system themes, and en/fa i18n architecture — all on row-level-secured Postgres with Zod validation, no secrets committed, and **27/27 Vitest green**.
+Covers the full personal-productivity loop: email/password auth with onboarding, categories and habits (difficulty 1–5, priority 1–4, points, durations, cognitive demand), deterministic 30-day idempotent task generation across `ONE_TIME/DAILY/WEEKLY/EVERY_N_DAYS` schedules, atomic idempotent completion (`complete_task` RPC) with timing scoring and difficulty multipliers, workload intelligence with kind overload warnings, and deterministic recommendations. On top of that: an **hour-by-hour time-boxing planner** (Top-3, persistent brain dump, solid duration blocks), a **one-task execution mode** with pause/resume and resume notes, a frictionless inbox, and an **adaptive engine with per-user behavioral learning** (duration prediction, completion probability, schedule fit — no LLMs, no external APIs): realistic capacity, learned buffers, energy-aware ranking, and a recovery engine where ML proposes, deterministic constraints decide, and you confirm.
+
+Built as a Next.js 14 + TypeScript modular monolith on Supabase (Auth + Postgres + RLS) with docs-first engineering (full program reference, architecture, database, security, deployment guides), full **en/fa i18n + RTL** including translated engine explanations, dark/light themes, mobile-first accessible shell, rate-limited hardened APIs, query/bundle performance passes — and **95/95 Vitest green**, MIT licensed.
 
 **Stack:** TypeScript · Next.js 14 · React · Tailwind CSS · Supabase (Auth/Postgres/RLS) · Zod · React Hook Form · Recharts · date-fns · next-themes · Vitest
 
