@@ -47,6 +47,14 @@ Whether it's a pixel-art level, a dashboard, or a full web platform, I care abou
 
 ## 🚀 What I'm building
 
+### 🛍️ [Stars Shop Bot — Telegram AI Account Store](https://github.com/AliMoradpourArani/stars-shop-bot)
+
+**A Telegram storefront for AI accounts with server-enforced catalog policy, atomic delivery, and a Persian RTL admin panel** — Cloudflare Workers + D1 + KV + Queues.
+
+Customers browse a nested bot menu, pay by card or Telegram Stars, upload private receipts, and open support tickets. Only **Google AI Pro (900,000 toman)** is purchasable; every other plan is shown as unavailable with no price, enforced server-side. Admins manage orders, products, menu, cards, users, tickets, broadcasts, settings, and role-based accounts from a React dashboard, with audit logs, Tehran-time sales reports, health checks, and race-safe inventory assignment that prevents double delivery.
+
+**Stack:** TypeScript · React · Vite · Tailwind CSS · Hono · Cloudflare Workers · D1 · KV · Queues · Telegram Bot API · Vitest
+
 ### 🗓️ [RoutineOS — Personal Routine, Scheduling & Performance Platform](https://github.com/AliMoradpourArani/routine-os)
 
 **A personal operating system for routines: plan → schedule → execute → score → analyze → improve** — and when reality changes, it helps you *recover* instead of forcing you to repair the whole schedule by hand.
@@ -114,6 +122,8 @@ An early Android app written in Java — Retrofit networking, RecyclerView lists
 ![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=flat-square&logo=postgresql&logoColor=white)
 ![SQLite](https://img.shields.io/badge/SQLite-003B57?style=flat-square&logo=sqlite&logoColor=white)
 ![FastAPI](https://img.shields.io/badge/FastAPI-009688?style=flat-square&logo=fastapi&logoColor=white)
+![Cloudflare Workers](https://img.shields.io/badge/Cloudflare_Workers-F38020?style=flat-square&logo=cloudflare&logoColor=white)
+![Telegram Bot API](https://img.shields.io/badge/Telegram_Bot_API-26A5E4?style=flat-square&logo=telegram&logoColor=white)
 ![Tailwind CSS](https://img.shields.io/badge/Tailwind_CSS-06B6D4?style=flat-square&logo=tailwindcss&logoColor=white)
 ![Godot](https://img.shields.io/badge/Godot-478CBF?style=flat-square&logo=godotengine&logoColor=white)
 ![GDScript](https://img.shields.io/badge/GDScript-355570?style=flat-square&logo=godotengine&logoColor=white)
@@ -127,6 +137,7 @@ An early Android app written in Java — Retrofit networking, RecyclerView lists
 **AI & Data:** Python · AI engineering · LLM integrations  \
 **Backend:** Python · FastAPI · Express · Next.js route handlers · Prisma · REST APIs · PostgreSQL · Supabase Auth/RLS · SQLite  \
 **Frontend:** React · Next.js · TypeScript · JavaScript · Vite · Tailwind CSS · CSS Modules  \
+**Cloud / Bots:** Cloudflare Workers · D1 · KV · Queues · Hono · Telegram Bot API  \
 **Games:** Godot · GDScript · Pixel art · Game design  \
 **Mobile / Infra:** Android (Java) · Docker · GitHub Actions · Git · Linux
 
