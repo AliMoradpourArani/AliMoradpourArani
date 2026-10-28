@@ -47,13 +47,13 @@ Whether it's a pixel-art level, a dashboard, or a full web platform, I care abou
 
 ## 🚀 What I'm building
 
-### 🛍️ [Stars Shop Bot — Telegram AI Account Store](https://github.com/AliMoradpourArani/stars-shop-bot)
+### 🛍️ [Stars Shop Bot — Telegram Storefront Platform](https://github.com/AliMoradpourArani/stars-shop-bot)
 
-**A Telegram storefront for AI accounts with server-enforced catalog policy, atomic delivery, and a Persian RTL admin panel** — Cloudflare Workers + D1 + KV + Queues.
+**A Cloudflare-native Telegram commerce platform with a server-enforced catalog, a staged order lifecycle, and a Persian RTL operations panel** — TypeScript monorepo on Workers + D1 + KV + Queues.
 
-Customers browse a nested bot menu, pay by card or Telegram Stars, upload private receipts, and open support tickets. Only **Google AI Pro (900,000 toman)** is purchasable; every other plan is shown as unavailable with no price, enforced server-side. Admins manage orders, products, menu, cards, users, tickets, broadcasts, settings, and role-based accounts from a React dashboard, with audit logs, Tehran-time sales reports, health checks, and race-safe inventory assignment that prevents double delivery.
+One request path runs from the Telegram webhook to the admin dashboard: `menu → product page → payment method → reserved order → receipt / Stars invoice → review → activation-link delivery → fulfilled`. The bot renders a nested catalog with availability and holds each unpaid order for a short reservation window before cleaning it up automatically; receipts stay private and are reachable only through authorized downloads. Payment confirmation never closes a sale on its own — the activation link is submitted from the dashboard, and the order is finalized only after Telegram accepts the message. A shared state machine and Zod schemas keep the bot, API and UI in sync, each step re-validates the live catalog server-side, admin requests carry role scopes plus audit logs, and a five-minute cron sweeps expired orders and publishes scheduled market-rate and product-ad posts to registered groups, with Tehran-time reporting on top.
 
-**Stack:** TypeScript · React · Vite · Tailwind CSS · Hono · Cloudflare Workers · D1 · KV · Queues · Telegram Bot API · Vitest
+**Dependencies:** TypeScript npm workspaces · Hono on Cloudflare Workers · D1 · KV · Queues · Cron Triggers · Telegram Bot API · React 18 + Vite · Tailwind CSS (RTL / Vazirmatn) · Zod · TGJU market data with crypto feed fallbacks · Vitest + SQLite migration tests · GitHub Actions
 
 ### 🗓️ [RoutineOS — Personal Routine, Scheduling & Performance Platform](https://github.com/AliMoradpourArani/routine-os)
 
