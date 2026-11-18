@@ -37,27 +37,36 @@ One shared workspace where students track activities, projects, and submissions,
 
 ## 👋 About me
 
-Hi! I'm **Ali Moradpour Arani**, a Computer Science graduate who loves to **build and create**.
+Hi! I'm **Ali Moradpour Arani**, a Computer Science graduate, AI engineer, and platform builder who loves to **build and create**.
 
-I hold a **bachelor's degree in Computer Science**, I work with **Python**, and I've developed **several games** along the way — from my very first prototypes to pixel-art platformers built in Godot. Beyond game development, I enjoy **web coding** and **AI engineering**, and I have a real interest in **design and computer graphics** — which shows up in the games and interfaces I make.
+I hold a **bachelor's degree in Computer Science**, work heavily with **Python and TypeScript**, and build full-lifecycle systems spanning **web platforms, AI engineering, Telegram ecosystems, and Godot game development**. I care deeply about clean architecture, great design, and rock-solid execution.
 
-Whether it's a pixel-art level, a dashboard, or a full web platform, I care about software that feels clean, looks good, and does its job well.
+> ### ⚡ Ideas, Speed & AI Agents: How I Build
+>
+> **Problems inspire ideas, but ideas only matter when they are alive.**
+>
+> I'm constantly observing real-world friction, and with every problem comes an idea for a solution. But I don't let ideas sit in a backlog or stay as theory. My core driver is **speed of execution** — I have many ideas, and I want to bring them from concept to production rapidly and see them **working and alive in the real world**.
+>
+> To make that happen, **I work hand-in-hand with AI agents and modern AI engineering as force multipliers**. Pairing architectural clarity with AI agents allows me to eliminate friction, iterate at blistering speed, write hardened test-driven code, and ship complex production platforms fast. **Dream fast, build with agents, see it live.**
 
 <br />
 
 ## 🚀 What I'm building
 
-### 🛍️ [Stars Shop Bot — Telegram Storefront Platform](https://github.com/AliMoradpourArani/stars-shop-bot)
+### 🛍️ [Stars Shop Bot — Telegram Commerce & Mini App Platform](https://github.com/AliMoradpourArani/stars-shop-bot)
 
-**A Cloudflare-native Telegram commerce platform for AI accounts with an in-bot wallet, card-to-card top-ups, referral commissions, automated group market engine, and a Persian RTL operations panel** — TypeScript monorepo on Workers + D1 + KV + Queues.
+**A high-performance Cloudflare-native commerce ecosystem with an in-bot customer interface, Telegram Mini App storefront, dual-currency checkout (In-Bot Toman Wallet + Telegram Stars), full in-bot conversational admin panel, automated IR Market catalog mirroring, and encrypted credential delivery** — TypeScript monorepo on Workers + D1 + KV + Queues + Pages.
 
 Engineered end-to-end for zero-paid-dependency edge execution (strictly within Cloudflare Free tier limits):
-- **Wallet-Only Checkout & Card Top-Ups:** All purchases are paid from an in-bot wallet via atomic debit-first transactions (`UPDATE ... RETURNING` prevents overdrafts) with instant order creation and compensating rollback safety. Card-to-card top-ups support custom/preset amounts (50k–50M Toman) with 30-minute reservations, KV receipt storage (JPEG/PNG/WebP magic-byte validation, document/media bloat rejection), and finance/owner approval backed by an idempotent ledger (`wallet_transactions.topup_id` unique index).
-- **Customer Referral & Anti-Loop Commission:** Deep-link attribution (`/start r_<id>`) with anti-self, anti-circular, and anti-overwrite guarantees, step-by-step guidance, and shareable promo cards; 5% purchase commission is credited to the referrer's wallet on external top-up money within 30 days (`orders.external_funding_toman`), while internal rewards/refunds strictly yield 0% commission to eliminate cascade credit loops.
-- **Group Features & Market Rates in Toman:** Dual-broadcast group engine (`my_chat_member` lifecycle) broadcasting real-time TGJU gold, currency, coin, and crypto market rates in Iranian Toman (Rial ÷ 10) twice daily and product ads three times daily; mirror failover across `call1`/`call2`/`call3` with crypto fallbacks and on-demand send-time freshness (`no-store`); fail-closed group admin controls (`/features`, `/enable`, `/disable`) and atomic `(chat_id, kind, slot)` post-claiming to prevent duplicates.
-- **Governed Operations & Delivery:** Order state machine (`created → awaiting_payment → awaiting_review → paid → fulfilled`), versioned purchase terms gate (`/terms`), PBKDF2 admin auth with session version revocation, DB-backed login rate limiting, atomic manual activation link delivery (`POST /api/admin/orders/:id/deliver`), and **67 Vitest tests (64 domain + 3 core) + 23 Python SQLite migration tests (11 migrations) green** with automated CI/CD via GitHub Actions.
+- **Dual Payment Engine (Wallet & Telegram Stars):** Atomic debit-first in-bot wallet checkout (`UPDATE ... RETURNING` prevents overdrafts) with compensating rollback safety and card-to-card receipt top-ups (50k–50M Toman, KV receipt storage, idempotent ledger). Alongside the wallet, native **Telegram Stars (XTR)** invoices allow instant in-chat payment with dynamic Toman-to-Stars rate conversion and one-tap in-bot Stars refunds.
+- **Telegram Mini App Storefront ([stars-shop-miniapp.pages.dev](https://stars-shop-miniapp.pages.dev)):** A modern mobile storefront built with React and an RTL `--tg-theme-*` design system, live catalog search, category chips, and bottom-sheet wallet checkout (`POST /api/mini/buy`).
+- **Comprehensive In-Bot Admin Panel (`/admin` v1 & v2):** Complete Telegram-native operations suite — payment & top-up approvals, manual chat delivery, ticket support, segmented broadcasts, and interactive conversational wizards for adding products, stocking encrypted inventory pools, category management, promo codes, card management, and user search with manual wallet adjustments.
+- **Automated Supplier Catalog Mirror (IR Market):** Full mirror covering 553 products across 9 categories with dynamic markup pricing based on live TGJU exchange rates; unattended hourly catalog re-sync operated via an automated external runner (`run_sync.sh` with scoped D1 token). Multi-stage fulfillment attempts instant AES-GCM credential vault delivery, supplier buy, or manual delivery with owner alerts.
+- **Customer Referral & Retention Engine:** Attribution deep links (`/start r_<id>`) with anti-loop commission rules (5% only on external top-up funds within 30 days), automated subscription renewal reminders (3d/1d/expiry), post-expiration win-back campaigns, and flexible promo code discounts.
+- **Redesigned Customer Experience:** Modern 2-column blue interactive grid (`/start`), two-column category browser with full-text product search, order history, and personal user profile. Real-time Toman market rate broadcasting in Telegram groups (TGJU gold, fiat, coins, crypto).
+- **Hardened Edge Architecture:** AES-GCM encrypted inventory vault (`vault.ts`), TOTP 2FA admin authentication (`totp.ts`), HTTP-only cookie sessions, versioned purchase terms, and **106 Vitest tests + 32 Python SQLite migration tests (21 migrations) green** with automated CI/CD via GitHub Actions deploying Worker, Admin Pages, and Mini App Pages.
 
-**Stack:** TypeScript (workspaces) · Cloudflare Workers (Hono) · Cloudflare D1 (SQLite) · Cloudflare KV · Cloudflare Queues · Cron Triggers · Telegram Bot API · React 18 · Vite · Tailwind CSS (RTL / Vazirmatn) · Zod · Vitest · Python · GitHub Actions
+**Stack:** TypeScript (workspaces) · Cloudflare Workers (Hono) · Cloudflare D1 (SQLite) · Cloudflare KV · Cloudflare Queues · Cloudflare Pages · Telegram Bot API & Mini App (Web App) · React 18 · Vite · Tailwind CSS (RTL / Vazirmatn) · Zod · Vitest · Python · GitHub Actions
 
 ### 🗓️ [RoutineOS — Personal Routine, Scheduling & Performance Platform](https://github.com/AliMoradpourArani/routine-os)
 
