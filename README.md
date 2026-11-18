@@ -78,6 +78,34 @@ Built as a Next.js 14 + TypeScript modular monolith on Supabase (Auth + Postgres
 
 **Stack:** TypeScript · Next.js 14 · React · Tailwind CSS · Supabase (Auth/Postgres/RLS) · Zod · React Hook Form · Recharts · date-fns · next-themes · Vitest
 
+### 🌸 [Pink Circle](https://github.com/AliMoradpourArani/Pink-Circle)
+
+**A hand-drawn top-down arena shooter built in Godot 4.4 — my university course project, and a small study in vector art, game feel, and upgrade economies.**
+
+Play as **Pinky**, a pink blob with an absurdly small gun, and survive endless waves of cyan jelly creatures in a minimalist forest. The gun auto-targets the nearest threat, so survival is all about movement: dodge the swarm, collect cash from every kill, and spend it on damage, range, health, or the next heal. Every upgrade gets more expensive, turning each run into a push-your-luck economy.
+
+**Designed and built end-to-end:** every character, tree, icon, bullet, and UI element is original layered SVG art; the combat model, five-upgrade cash economy, animation state machines, and Voronoi smoke shader are all implemented in GDScript.
+
+**Stack:** Godot 4.4 · GDScript · Mobile renderer · mobile-first virtual joystick · custom `canvas_item` shader
+
+[**Repository**](https://github.com/AliMoradpourArani/Pink-Circle)
+
+<p align="center"><img src="https://raw.githubusercontent.com/AliMoradpourArani/Pink-Circle/main/docs/screenshot.png" width="720" alt="Pink Circle gameplay screenshot" /></p>
+
+### 🔺 [Toxic Triangle](https://github.com/AliMoradpourArani/tripoison)
+
+**A neon top-down survival game created for an online game jam — exported for the browser, and built around one vicious rule: your toxicity is both your weapon and your timer.**
+
+Pilot a glowing triangle against waves of geometric enemies. Your laser hits harder as toxicity rises, poison bottles spike it, enemy contact drains it, and the meter constantly decays. Reach **zero or full** and the run ends. Clear four escalating waves, unlock the bottle, and keep the bar alive.
+
+**Scoped and shipped under jam pressure:** two enemy archetypes, two weapons, 26 spawn points, GPU particle beams and explosions, floating damage, and a complete game-over/finish loop — with every shape, pad, bar, and particle designed by me as original SVG art.
+
+**Stack:** Godot 4.4 · GDScript · GL Compatibility renderer · HDR 2D · Web export
+
+[**Repository**](https://github.com/AliMoradpourArani/tripoison)
+
+<p align="center"><img src="https://raw.githubusercontent.com/AliMoradpourArani/tripoison/main/docs/screenshot.png" width="720" alt="Toxic Triangle gameplay screenshot" /></p>
+
 ### 🎮 [Indie Game Platform](https://github.com/AliMoradpourArani/indie-game-platform)
 
 **A modern, local-first marketplace platform for independent game developers** — connecting players, developers, and administrators.
