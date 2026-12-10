@@ -12,6 +12,9 @@
 <a href="https://hoosseinrahimi.github.io/ForgeFlow-AI/">
   <img src="https://img.shields.io/badge/Live-ForgeFlow%20AI-6f42c1?style=for-the-badge&logo=githubpages&logoColor=white" alt="ForgeFlow AI live showcase" />
 </a>
+<a href="https://yellowcore.aaammmmoradali-4oqgv.arvanedge.ir/">
+  <img src="https://img.shields.io/badge/Play-YELLOWCORE-ffd24a?style=for-the-badge&logo=godotengine&logoColor=070b12" alt="Play YELLOWCORE live" />
+</a>
 
 </div>
 
@@ -77,6 +80,20 @@ Covers the full personal-productivity loop: email/password auth with onboarding,
 Built as a Next.js 14 + TypeScript modular monolith on Supabase (Auth + Postgres + RLS) with docs-first engineering (full program reference, architecture, database, security, deployment guides), full **en/fa i18n + RTL** including translated engine explanations, dark/light themes, mobile-first accessible shell, rate-limited hardened APIs, query/bundle performance passes — and **95/95 Vitest green**, MIT licensed.
 
 **Stack:** TypeScript · Next.js 14 · React · Tailwind CSS · Supabase (Auth/Postgres/RLS) · Zod · React Hook Form · Recharts · date-fns · next-themes · Vitest
+
+### ⚡ [YELLOWCORE (`هستهٔ زرد`)](https://github.com/AliMoradpourArani/YELLOWCORE)
+
+**An arcade reactor-defense strategy game built with Godot 4.7 and shipped as a 1:1 single-file HTML5 Edge Edition — defend the central uranium core against escalating geometric swarms on desktop and mobile.**
+
+Command an autonomous hexagonal turret at the heart of a dark obsidian arena. Every wave forces a sharp risk-reward call: spend **Charge** mid-battle across Attack, Defense, and Utility tabs, or bank it for **+10% Wave Interest**. Conquer **4 escalating 10-wave stages** and Wave-10 Bosses (Squares, flanking/evading Circles, ranged Triangles, and shielded Pentagons), draft from **7 Boss Reward Cards** (Nova Pulse, Dual Barrel, Ricochet, Core Leech, Barrel, Lens, Capacitor), trigger **click-to-detonate EMP shockwaves**, unlock **2× speed**, and climb **Endless Mode**.
+
+**Engineered end-to-end:** 100% procedural vector art and synth audio, centralized `Balance`/`Stats` math, proportional desktop/mobile arena scaling, permanent Lv. 14 Core Workshop progression, automated visual and playthrough QA suites, and an **ArvanCloud Edge + Baserow** live global leaderboard with mutual `+50` credit referral invites.
+
+**Stack:** Godot 4.7 · GDScript · GL Compatibility · Procedural Vector Art & Audio · HTML5 Canvas · ArvanCloud Edge · Baserow REST API
+
+[**▶ Play Live in Browser**](https://yellowcore.aaammmmoradali-4oqgv.arvanedge.ir/) · [**🌐 Dedicated Game Page**](https://alimoradpourarani.github.io/YELLOWCORE/) · [**Repository**](https://github.com/AliMoradpourArani/YELLOWCORE)
+
+<p align="center"><img src="https://raw.githubusercontent.com/AliMoradpourArani/YELLOWCORE/main/docs/assets/hero.png" width="720" alt="YELLOWCORE — هستهٔ زرد" /></p>
 
 ### 🌸 [Pink Circle](https://github.com/AliMoradpourArani/Pink-Circle)
 
